@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journey Junction Holidays</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>Journey Junction Holidays</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#packages">Packages</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    
+<section id="home" class="hero">
+    <div class="slider">
+        <div class="slide active"></div>
+        <div class="slide"></div>
+        <div class="slide"></div>
+    </div>
+
+    <div class="hero-content">
+        <h1>Explore The World With Us</h1>
+        <p>Your Journey, Our Responsibility.</p>
+        <a href="#packages" class="btn">Explore Packages</a>
+    </div>
+</section>
+
+
+    <!-- Destinations -->
+    <section id="destinations">
+        <h2>Popular Destinations</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=600" alt="Manali">
+                <h3>Manali</h3>
+                <p>Enjoy the beauty of mountains.</p>
+            </div>
+
+            <div class="card">
+                
+<img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80" alt="Goa">
+
+                <h3>Goa</h3>
+                <p>Relax and enjoy beautiful beaches.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=600" alt="Kashmir">
+                <h3>Kashmir</h3>
+                <p>Discover the beauty of nature.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+   
+
+<section id="packages">
+    <h2>Our Tour Packages</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Family Tour</h3>
+            <p>Enjoy memorable holidays with your family.</p>
+            <button class="btn" onclick="showDetails('Family Tour', 'Enjoy a wonderful family holiday with sightseeing, comfortable stays and memorable experiences.')">View Details</button>
+        </div>
+
+        <div class="card">
+            <h3>Adventure Tour</h3>
+            <p>Experience exciting adventures.</p>
+            <button class="btn" onclick="showDetails('Adventure Tour', 'Enjoy trekking, nature exploration and exciting outdoor activities.')">View Details</button>
+        </div>
+
+        <div class="card">
+            <h3>Honeymoon Tour</h3>
+            <p>Make beautiful memories together.</p>
+            <button class="btn" onclick="showDetails('Honeymoon Tour', 'Enjoy a romantic holiday with beautiful destinations and special experiences.')">View Details</button>
+        </div>
+
+    </div>
+</section>
+
+<div id="packagePopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closeDetails()">&times;</span>
+        <h2 id="popupTitle"></h2>
+        <p id="popupDescription"></p>
+        <a href="#contact" class="btn" onclick="closeDetails()">Enquire Now</a>
+    </div>
+</div>
+
+
+<div id="packagePopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closeDetails()">&times;</span>
+        <h2 id="popupTitle"></h2>
+        <p id="popupDescription"></p>
+        <a href="#contact" class="btn" onclick="closeDetails()">Enquire Now</a>
+    </div>
+</div>
+
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Plan Your Next Trip</h2>
+        <p>Tell us where you want to travel!</p>
+
+        <form id="enquiryForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Destination" required>
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit" class="btn">Submit Enquiry</button>
+        </form>
+    </section>
+
+<a href="https://wa.me/919404102242"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener">
+   WhatsApp Us
+</a>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Journey Junction Holidays. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
