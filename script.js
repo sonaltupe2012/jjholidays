@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const destination = inputs[2].value;
             const message = form.querySelector("textarea").value;
 
-            const phoneNumber = "91XXXXXXXXXX";
+            const phoneNumber = "919404102242";
 
             const whatsappMessage =
                 "Hello Journey Junction Holidays!" +
